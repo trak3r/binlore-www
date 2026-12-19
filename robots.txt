@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://binlore.wiki/sitemap.xml

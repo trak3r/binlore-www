@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Binlore</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        background: #f4f6fb;
+        color: #1b2140;
+        font-family: Nunito, sans-serif;
+      }
+      a {
+        color: #4c5dff;
+      }
+    </style>
+    <script>
+      (function () {
+        var path = location.pathname;
+        var prefix = "/binlore-www";
+        if (path.indexOf(prefix) === 0) path = path.slice(prefix.length) || "/";
+        var corporate = {
+          "/": true,
+          "/index.html": true,
+          "/privacy": true,
+          "/privacy.html": true,
+          "/404.html": true,
+        };
+        if (corporate[path]) {
+          location.replace(path.indexOf("/privacy") === 0 ? "privacy.html" : "./");
+          return;
+        }
+        location.replace("https://bin.binlore.wiki" + path + location.search + location.hash);
+      })();
+    </script>
+  </head>
+  <body>
+    <p>
+      Looking for the Barely Informed News Lore Wiki?
+      <a href="https://bin.binlore.wiki">It's over here now!</a>
+    </p>
+  </body>
+</html>
